@@ -1,2 +1,4 @@
 [[Home]]\
-[[Installation]]
+[[Installation]]\
+[[Using DataBench]]\
+[[SQL Guide]]
