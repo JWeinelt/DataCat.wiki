@@ -25,4 +25,5 @@ Using DataBench\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Using the Event system]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Adding new database types]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Adding new UI elements]]\
-&nbsp;&nbsp;&nbsp;&nbsp;[[Using the Language API]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[Using the Language API]]\
+&nbsp;&nbsp;&nbsp;&nbsp;[[Contributing]]
