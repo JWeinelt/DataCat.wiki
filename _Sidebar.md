@@ -15,6 +15,7 @@ Using DataBench\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Structure]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Queries]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Aggregates]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[JOINs]]
 
 [[API]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Getting started]]\
