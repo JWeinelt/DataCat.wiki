@@ -1,0 +1,1 @@
+In SQL, every *command* is a *query.*
