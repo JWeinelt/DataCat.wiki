@@ -14,8 +14,6 @@ Using DataBench\
 [[SQL Guide]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Structure]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Queries]]\
-&nbsp;&nbsp;&nbsp;&nbsp;[[Updating Data]]\
-&nbsp;&nbsp;&nbsp;&nbsp;[[Deleting Data]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Tables]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Views]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Aggregates]]
