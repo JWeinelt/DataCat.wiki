@@ -7,7 +7,8 @@
 Using DataBench\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Installing drivers]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Connecting to Databases]]\
-&nbsp;&nbsp;&nbsp;&nbsp;[[Managing Projects]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[Managing Projects]]\
+&nbsp;&nbsp;&nbsp;&nbsp;[[Managing Plugins]]
 
 [[Updates]]
 
