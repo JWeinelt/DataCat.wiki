@@ -41,4 +41,4 @@ Using DataBench\
 &nbsp;&nbsp;&nbsp;&nbsp;[[What's the marketplace?]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[How to use]]\
 &nbsp;&nbsp;&nbsp;&nbsp;[[Deploying Plugins]]\
-&nbsp;&nbsp;&nbsp;&nbsp;[[Deploying Yarns]]\
+&nbsp;&nbsp;&nbsp;&nbsp;[[Deploying Yarns]]
